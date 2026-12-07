@@ -1,0 +1,637 @@
+[
+ {
+  "text": "Você",
+  "start": 0.0,
+  "end": 0.213
+ },
+ {
+  "text": "não",
+  "start": 0.213,
+  "end": 0.373
+ },
+ {
+  "text": "vai",
+  "start": 0.373,
+  "end": 0.553
+ },
+ {
+  "text": "emagrecer",
+  "start": 0.553,
+  "end": 0.933
+ },
+ {
+  "text": "de",
+  "start": 0.933,
+  "end": 1.093
+ },
+ {
+  "text": "verdade",
+  "start": 1.093,
+  "end": 1.433
+ },
+ {
+  "text": "se",
+  "start": 1.433,
+  "end": 1.633
+ },
+ {
+  "text": "continuar",
+  "start": 1.633,
+  "end": 1.813
+ },
+ {
+  "text": "fazendo",
+  "start": 1.813,
+  "end": 2.173
+ },
+ {
+  "text": "essas",
+  "start": 2.173,
+  "end": 2.393
+ },
+ {
+  "text": "3",
+  "start": 2.393,
+  "end": 2.633
+ },
+ {
+  "text": "coisas.",
+  "start": 2.633,
+  "end": 2.973
+ },
+ {
+  "text": "A",
+  "start": 3.168,
+  "end": 3.248
+ },
+ {
+  "text": "primeira",
+  "start": 3.248,
+  "end": 3.548
+ },
+ {
+  "text": "é",
+  "start": 3.548,
+  "end": 3.968
+ },
+ {
+  "text": "olhar",
+  "start": 3.968,
+  "end": 4.148
+ },
+ {
+  "text": "só",
+  "start": 4.148,
+  "end": 4.408
+ },
+ {
+  "text": "pra",
+  "start": 4.408,
+  "end": 4.548
+ },
+ {
+  "text": "",
+  "start": 4.548,
+  "end": 4.628
+ },
+ {
+  "text": "balança.",
+  "start": 4.628,
+  "end": 4.968
+ },
+ {
+  "text": "Quando",
+  "start": 5.058,
+  "end": 5.218
+ },
+ {
+  "text": "você",
+  "start": 5.218,
+  "end": 5.478
+ },
+ {
+  "text": "começa",
+  "start": 5.478,
+  "end": 5.698
+ },
+ {
+  "text": "a",
+  "start": 5.698,
+  "end": 5.898
+ },
+ {
+  "text": "treinar,",
+  "start": 5.898,
+  "end": 6.238
+ },
+ {
+  "text": "você",
+  "start": 6.598,
+  "end": 6.698
+ },
+ {
+  "text": "vai",
+  "start": 6.698,
+  "end": 6.798
+ },
+ {
+  "text": "ganhar",
+  "start": 6.798,
+  "end": 7.018
+ },
+ {
+  "text": "músculo",
+  "start": 7.018,
+  "end": 7.498
+ },
+ {
+  "text": "e",
+  "start": 7.498,
+  "end": 7.758
+ },
+ {
+  "text": "reter",
+  "start": 7.758,
+  "end": 7.998
+ },
+ {
+  "text": "um",
+  "start": 7.998,
+  "end": 8.118
+ },
+ {
+  "text": "pouco",
+  "start": 8.118,
+  "end": 8.298
+ },
+ {
+  "text": "de",
+  "start": 8.298,
+  "end": 8.478
+ },
+ {
+  "text": "água.",
+  "start": 8.478,
+  "end": 8.738
+ },
+ {
+  "text": "Então,",
+  "start": 8.85,
+  "end": 9.15
+ },
+ {
+  "text": "o",
+  "start": 9.51,
+  "end": 9.59
+ },
+ {
+  "text": "peso",
+  "start": 9.59,
+  "end": 9.79
+ },
+ {
+  "text": "",
+  "start": 9.79,
+  "end": 9.95
+ },
+ {
+  "text": "pode",
+  "start": 9.95,
+  "end": 10.11
+ },
+ {
+  "text": "travar",
+  "start": 10.11,
+  "end": 10.55
+ },
+ {
+  "text": "mesmo",
+  "start": 10.55,
+  "end": 10.89
+ },
+ {
+  "text": "com",
+  "start": 10.89,
+  "end": 11.11
+ },
+ {
+  "text": "você",
+  "start": 11.11,
+  "end": 11.39
+ },
+ {
+  "text": "perdendo",
+  "start": 11.39,
+  "end": 11.77
+ },
+ {
+  "text": "gordura.",
+  "start": 11.77,
+  "end": 12.23
+ },
+ {
+  "text": "A",
+  "start": 12.333,
+  "end": 12.475
+ },
+ {
+  "text": "segunda",
+  "start": 12.475,
+  "end": 12.855
+ },
+ {
+  "text": "é",
+  "start": 12.855,
+  "end": 13.083
+ },
+ {
+  "text": "só",
+  "start": 13.268,
+  "end": 13.408
+ },
+ {
+  "text": "fechar",
+  "start": 13.408,
+  "end": 13.648
+ },
+ {
+  "text": "a",
+  "start": 13.648,
+  "end": 13.788
+ },
+ {
+  "text": "boca",
+  "start": 13.788,
+  "end": 14.008
+ },
+ {
+  "text": "e",
+  "start": 14.008,
+  "end": 14.308
+ },
+ {
+  "text": "passar",
+  "start": 14.308,
+  "end": 14.548
+ },
+ {
+  "text": "o",
+  "start": 14.548,
+  "end": 14.728
+ },
+ {
+  "text": "dia",
+  "start": 14.728,
+  "end": 14.928
+ },
+ {
+  "text": "inteiro",
+  "start": 14.928,
+  "end": 15.368
+ },
+ {
+  "text": "sentado.",
+  "start": 15.368,
+  "end": 15.908
+ },
+ {
+  "text": "Aí",
+  "start": 16.018,
+  "end": 16.158
+ },
+ {
+  "text": "todo",
+  "start": 16.238,
+  "end": 16.398
+ },
+ {
+  "text": "",
+  "start": 16.398,
+  "end": 16.678
+ },
+ {
+  "text": "esforço",
+  "start": 16.678,
+  "end": 16.898
+ },
+ {
+  "text": "fica",
+  "start": 16.898,
+  "end": 17.038
+ },
+ {
+  "text": "na",
+  "start": 17.038,
+  "end": 17.178
+ },
+ {
+  "text": "dieta",
+  "start": 17.178,
+  "end": 17.438
+ },
+ {
+  "text": "e",
+  "start": 17.438,
+  "end": 17.898
+ },
+ {
+  "text": "parte",
+  "start": 17.898,
+  "end": 18.118
+ },
+ {
+  "text": "do",
+  "start": 18.118,
+  "end": 18.278
+ },
+ {
+  "text": "que",
+  "start": 18.278,
+  "end": 18.378
+ },
+ {
+  "text": "você",
+  "start": 18.378,
+  "end": 18.638
+ },
+ {
+  "text": "perde",
+  "start": 18.638,
+  "end": 19.038
+ },
+ {
+  "text": "é",
+  "start": 19.038,
+  "end": 19.278
+ },
+ {
+  "text": "músculo.",
+  "start": 19.278,
+  "end": 19.758
+ },
+ {
+  "text": "O",
+  "start": 19.792,
+  "end": 19.908
+ },
+ {
+  "text": "exercício",
+  "start": 19.908,
+  "end": 20.528
+ },
+ {
+  "text": "",
+  "start": 20.668,
+  "end": 20.908
+ },
+ {
+  "text": "vai",
+  "start": 20.908,
+  "end": 21.048
+ },
+ {
+  "text": "aumentar",
+  "start": 21.048,
+  "end": 21.368
+ },
+ {
+  "text": "o",
+  "start": 21.368,
+  "end": 21.588
+ },
+ {
+  "text": "gasto",
+  "start": 21.588,
+  "end": 21.788
+ },
+ {
+  "text": "calórico",
+  "start": 21.788,
+  "end": 22.228
+ },
+ {
+  "text": "e",
+  "start": 22.333,
+  "end": 22.462
+ },
+ {
+  "text": "proteger",
+  "start": 22.462,
+  "end": 22.982
+ },
+ {
+  "text": "o",
+  "start": 22.982,
+  "end": 23.242
+ },
+ {
+  "text": "que",
+  "start": 23.242,
+  "end": 23.322
+ },
+ {
+  "text": "você",
+  "start": 23.322,
+  "end": 23.542
+ },
+ {
+  "text": "não",
+  "start": 23.542,
+  "end": 23.702
+ },
+ {
+  "text": "quer",
+  "start": 23.702,
+  "end": 23.862
+ },
+ {
+  "text": "perder,",
+  "start": 23.862,
+  "end": 24.222
+ },
+ {
+  "text": "o",
+  "start": 24.357,
+  "end": 24.477
+ },
+ {
+  "text": "músculo.",
+  "start": 24.477,
+  "end": 24.897
+ },
+ {
+  "text": "E",
+  "start": 25.0,
+  "end": 25.167
+ },
+ {
+  "text": "a",
+  "start": 25.167,
+  "end": 25.267
+ },
+ {
+  "text": "terceira",
+  "start": 25.267,
+  "end": 25.727
+ },
+ {
+  "text": "é",
+  "start": 25.857,
+  "end": 26.037
+ },
+ {
+  "text": "ser",
+  "start": 26.037,
+  "end": 26.117
+ },
+ {
+  "text": "certinho",
+  "start": 26.117,
+  "end": 26.577
+ },
+ {
+  "text": "a",
+  "start": 26.577,
+  "end": 26.657
+ },
+ {
+  "text": "semana",
+  "start": 26.657,
+  "end": 26.877
+ },
+ {
+  "text": "toda",
+  "start": 26.877,
+  "end": 27.297
+ },
+ {
+  "text": "e",
+  "start": 27.297,
+  "end": 27.542
+ },
+ {
+  "text": "chegar",
+  "start": 27.672,
+  "end": 27.912
+ },
+ {
+  "text": "no",
+  "start": 27.912,
+  "end": 28.092
+ },
+ {
+  "text": "final",
+  "start": 28.092,
+  "end": 28.252
+ },
+ {
+  "text": "de",
+  "start": 28.252,
+  "end": 28.352
+ },
+ {
+  "text": "semana,",
+  "start": 28.352,
+  "end": 28.732
+ },
+ {
+  "text": "liberar",
+  "start": 28.972,
+  "end": 29.412
+ },
+ {
+  "text": "tudo.",
+  "start": 29.412,
+  "end": 29.772
+ },
+ {
+  "text": "2",
+  "start": 29.958,
+  "end": 30.278
+ },
+ {
+  "text": "dias",
+  "start": 30.278,
+  "end": 30.478
+ },
+ {
+  "text": "de",
+  "start": 30.478,
+  "end": 30.658
+ },
+ {
+  "text": "exagero",
+  "start": 30.658,
+  "end": 31.138
+ },
+ {
+  "text": "podem",
+  "start": 31.138,
+  "end": 31.418
+ },
+ {
+  "text": "apagar",
+  "start": 31.418,
+  "end": 31.818
+ },
+ {
+  "text": "5",
+  "start": 31.818,
+  "end": 32.278
+ },
+ {
+  "text": "dias",
+  "start": 32.278,
+  "end": 32.718
+ },
+ {
+  "text": "de",
+  "start": 32.833,
+  "end": 32.972
+ },
+ {
+  "text": "esforço.",
+  "start": 32.972,
+  "end": 33.512
+ },
+ {
+  "text": "Me",
+  "start": 33.625,
+  "end": 33.758
+ },
+ {
+  "text": "segue",
+  "start": 33.758,
+  "end": 33.958
+ },
+ {
+  "text": "aqui",
+  "start": 33.958,
+  "end": 34.178
+ },
+ {
+  "text": "para",
+  "start": 34.178,
+  "end": 34.378
+ },
+ {
+  "text": "emagrecer",
+  "start": 34.378,
+  "end": 34.958
+ },
+ {
+  "text": "do",
+  "start": 34.958,
+  "end": 35.078
+ },
+ {
+  "text": "jeito",
+  "start": 35.078,
+  "end": 35.238
+ },
+ {
+  "text": "certo.",
+  "start": 35.238,
+  "end": 35.538
+ }
+]

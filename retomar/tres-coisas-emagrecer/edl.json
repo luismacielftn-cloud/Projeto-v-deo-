@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "sources": {
+    "fonte": "/home/user/Projeto-v-deo-/videos/v10/fonte.mp4"
+  },
+  "ranges": [
+    {
+      "source": "fonte",
+      "start": 0.4167,
+      "end": 3.5417
+    },
+    {
+      "source": "fonte",
+      "start": 3.6667,
+      "end": 5.5833
+    },
+    {
+      "source": "fonte",
+      "start": 5.8333,
+      "end": 9.625
+    },
+    {
+      "source": "fonte",
+      "start": 9.8333,
+      "end": 13.3333
+    },
+    {
+      "source": "fonte",
+      "start": 13.7083,
+      "end": 14.4583
+    },
+    {
+      "source": "fonte",
+      "start": 14.625,
+      "end": 17.5
+    },
+    {
+      "source": "fonte",
+      "start": 17.75,
+      "end": 21.5833
+    },
+    {
+      "source": "fonte",
+      "start": 21.8333,
+      "end": 24.375
+    },
+    {
+      "source": "fonte",
+      "start": 24.5417,
+      "end": 26.5417
+    },
+    {
+      "source": "fonte",
+      "start": 26.6667,
+      "end": 27.3333
+    },
+    {
+      "source": "fonte",
+      "start": 27.5833,
+      "end": 28.4167
+    },
+    {
+      "source": "fonte",
+      "start": 28.6667,
+      "end": 30.375
+    },
+    {
+      "source": "fonte",
+      "start": 30.5,
+      "end": 32.9167
+    },
+    {
+      "source": "fonte",
+      "start": 33.25,
+      "end": 36.125
+    },
+    {
+      "source": "fonte",
+      "start": 36.2917,
+      "end": 37.0833
+    },
+    {
+      "source": "fonte",
+      "start": 37.4167,
+      "end": 39.6667
+    }
+  ],
+  "total_duration_s": 35.875
+}
